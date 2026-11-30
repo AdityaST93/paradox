@@ -1,7 +1,9 @@
 # PARADOX - Bitcoin-Based Cybersecurity & Blockchain Intelligence Platform
 
 ## Overview
-PARADOX is a professional dark-themed cybersecurity platform for Bitcoin-based analysis and blockchain intelligence. Built with Python, Streamlit, and cryptographic libraries, it provides 10 working modules for education, demonstration, and security analysis.
+PARADOX is a professional dark-themed cybersecurity platform for Bitcoin-based analysis and blockchain intelligence. Built with Python, Streamlit, and cryptographic libraries, it provides nine working modules for education, demonstration, and security analysis.
+
+**Live demo:** [paradox-f9xvauu7di2t7a8uhe3ezr.streamlit.app](https://paradox-f9xvauu7di2t7a8uhe3ezr.streamlit.app/)
 
 ## Features
 - 🔬 SHA-256 Hashing Laboratory - Test and verify SHA-256 hash functions
@@ -27,19 +29,25 @@ paradox/
 ## Installation
 
 ### Prerequisites
-- Python 3.10 or higher
+- Python 3.10 or higher (tested on Python 3.13)
 - pip package manager
 
 ### Install Dependencies
 ```bash
 # From the paradox directory
 cd paradox
-pip install -r requirements.txt
+python -m venv .venv
+# Windows:
+.\.venv\Scripts\Activate.ps1
+# macOS / Linux:
+# source .venv/bin/activate
+
+python -m pip install -r requirements.txt
 ```
 
 ### Launch the Application
 ```bash
-streamlit run paradox.py
+python -m streamlit run paradox.py
 ```
 
 The application will open at `http://localhost:8501`
@@ -121,7 +129,7 @@ The application will open at `http://localhost:8501`
 ## Unit Tests
 Run the complete test suite:
 ```bash
-pytest tests/ -v
+python -m pytest tests/ -v
 ```
 
 ### Test Coverage
@@ -148,39 +156,20 @@ pytest tests/ -v
 ## Project Structure
 ```
 paradox/
-├── paradox.py          # Main Streamlit application (10 modules)
+├── paradox.py          # Main Streamlit application (9 modules)
+├── test_app.py         # Minimal Streamlit smoke test
+├── sample_file.txt     # Sample data for the file integrity demo
 ├── requirements.txt    # Dependencies: streamlit, plotly, pytest, cryptography
-├── README.md          # Documentation
+├── LICENSE             # MIT License
+├── README.md           # Documentation
 └── tests/
-    ├── test_sha256.py    # SHA-256 test suite
-    ├── test_merkle.py    # Merkle tree test suite
-    ├── test_pow.py       # Proof-of-work test suite
-    ├── test_block.py     # Block header test suite
-    └── test_report.py    # Report generation test suite
+    └── test_core.py    # Unit tests for core functions
 ```
 
-## Presentation Guide (for Tomorrow's Demo)
-
-### Demo Flow (15 minutes)
-1. **Introduction (2 min)**: Present PARADOX platform overview and goals
-2. **SHA-256 Demo (3 min)**: Show hash generation and test vector verification
-3. **Double SHA-256 (2 min)**: Demonstrate Bitcoin's hashing and verify 'hello' vector
-4. **Merkle Tree (3 min)**: Build tree from sample transactions and generate proof
-5. **PoW Mining (3 min)**: Mine a block with configurable difficulty
-6. **Block Header Analysis (2 min)**: Parse a sample block header
-7. **Report Generation (1 min)**: Download the analysis report
-8. **Q&A (1 min)**: Answer questions about the platform
-
-### Key Selling Points
-- **No blockchain required**: Runs entirely locally
-- **Educational focus**: Real cryptographic primitives, not simulations
-- **Professional UI**: Premium dark theme suitable for presentations
-- **All modules working**: 10/10 functional components
-- **Tested and verified**: Unit tests pass with known vectors
-
-### Troubleshooting
-- If Streamlit can't load dependencies, run: `pip install -r requirements.txt --break-system-packages`
-- If port 8501 is occupied, use: `streamlit run paradox.py --server.port 8502`
+## Troubleshooting
+- If Streamlit can't load dependencies, run: `python -m pip install -r requirements.txt`
+- On Python 3.13, keep dependencies unpinned so pip installs prebuilt wheels (no C++ compiler needed)
+- If port 8501 is occupied, use: `python -m streamlit run paradox.py --server.port 8502`
 - If CSS styling looks off, refresh the page or clear browser cache
 
 ## License
