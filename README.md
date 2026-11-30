@@ -175,5 +175,9 @@ paradox/
 ## License
 MIT License — see [LICENSE](LICENSE) for the full text. Free for educational, personal, and commercial use with attribution.
 
+## Author
+**Aditya Singh Thakur** — B.Tech CSE (Cybersecurity)
+GitHub: [AdityaST93](https://github.com/AdityaST93)
+
 ## Contact
 PARADOX Project - Bitcoin Cybersecurity & Blockchain Intelligence Platform
