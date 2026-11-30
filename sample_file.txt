@@ -1,0 +1,14 @@
+PARADOX - Bitcoin Cybersecurity Platform
+=========================================
+
+Sample File for File Integrity Checker Demo
+
+This file is used to test the SHA-256 file integrity checking module.
+Upload this file to calculate its hash, then verify tamper detection.
+
+Bitcoin Genesis Block Info:
+- Block Hash: 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+- Timestamp: 2009-01-03 18:15:05 UTC
+- Nonce: 2083236893
+
+Created for college presentation demo.
