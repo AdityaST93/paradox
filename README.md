@@ -184,7 +184,7 @@ paradox/
 - If CSS styling looks off, refresh the page or clear browser cache
 
 ## License
-MIT License - Free for educational and non-commercial use.
+MIT License — see [LICENSE](LICENSE) for the full text. Free for educational, personal, and commercial use with attribution.
 
 ## Contact
 PARADOX Project - Bitcoin Cybersecurity & Blockchain Intelligence Platform
